@@ -54,9 +54,9 @@ claude --version
 
 | 文件名 | 适用平台 | 大小 | 下载 |
 |---|---|---|---|
-| `claude-goweb-windows-amd64.exe` | Windows x86_64 | 23MB | [下载](https://github.com/YOUR_USERNAME/claude-goweb-bin/raw/main/claude-goweb-windows-amd64.exe) |
-| `claude-goweb-linux-amd64` | Linux x86_64 | 22MB | [下载](https://github.com/YOUR_USERNAME/claude-goweb-bin/raw/main/claude-goweb-linux-amd64) |
-| `claude-goweb-linux-arm64` | Linux ARM64 | 20MB | [下载](https://github.com/YOUR_USERNAME/claude-goweb-bin/raw/main/claude-goweb-linux-arm64) |
+| `claude-goweb-windows-amd64.exe` | Windows x86_64 | 23MB | [下载](https://github.com/kehuai007/claude-goweb-bin/blob/main/claude-goweb-windows-amd64.exe) |
+| `claude-goweb-linux-amd64` | Linux x86_64 | 22MB | [下载](https://github.com/kehuai007/claude-goweb-bin/blob/main/claude-goweb-linux-amd64) |
+| `claude-goweb-linux-arm64` | Linux ARM64 | 20MB | [下载](https://github.com/kehuai007/claude-goweb-bin/blob/main/claude-goweb-linux-arm64) |
 
 ## 快速运行（不安装服务）
 
@@ -113,7 +113,7 @@ sudo ./claude-goweb-linux-amd64 uninstall
 ## 数据存储
 
 - **Windows**：`C:\ProgramData\<binary-name>.<binary-name>_data\`
-- **Linux**：`~/.claude-goweb_data/`
+- **Linux**：`/usr/local/bin/.<binary-name>_data/`
 
 其中 `<binary-name>` 为二进制文件名转为驼峰命名（如 `claude-goweb.exe` → `claudeGoweb`）。
 
